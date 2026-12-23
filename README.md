@@ -3,7 +3,9 @@
 Free Android app and Mini App by Fortexa Investigations LLC. Enter a company name or a website address — Verifybiz checks it against official warning lists of financial regulators and other fraud databases. The check runs entirely on the device; the app collects no personal data.
 
 **Get the app:** Google Play — https://fortexainvestigations.com/app/
+
 **Same check in Telegram:** https://t.me/Verifybizbot
+
 **Mini App:** https://verifybiz.fortexainvestigations.com/
 
 ## Data sources
